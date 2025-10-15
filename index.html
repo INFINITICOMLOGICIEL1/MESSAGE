@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Message de Saint-Valentin</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff0f5;
+      text-align: center;
+      padding: 50px;
+}
+    #message {
+      display: none;
+      background-color: #ffe4e1;
+      border: 2px solid #ff69b4;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 20px;
+      white-space: pre-wrap;
+}
+.heart {
+      color: red;
+      font-size: 24px;
+}
+    input {
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+}
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #ff69b4;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+}
+  </style>
+</head>
+<body>
+
+  <h1>💖 Entrez le code secret 💖</h1>
+  <input type="text" id="codeInput" placeholder="Code secret">
+  <button onclick="checkCode()">Valider</button>
+
+  <div id="message">
+    <p class="heart">❤❤❤</p>
+    <h2>Objet: Quelques mots qui me tiennent à cœur.</h2>
+    <p>
+    Je voulais prendre un moment pour te parler avec la plus grande sincérité.
+
+    Je sais que tu as été très claire sur le fait de vouloir que nous restions amis, et je veux que tu saches que je respecte profondément ta décision. Je ne chercherai jamais à forcer les choses, car la dernière chose que je supporterais, c'est de te mettre mal à l'aise ou de briser ce lien unique qui nous unit. Avoir ton amitié est déjà un cadeau inestimable, et je chéris chacun de nos moments partagés.
+
+    Cependant, je dois être parfaitement honnête avec toi, car tu mérites la vérité. Les sentiments que j'ai pour toi dépassent largement le cadre de l'amitié. Tu es bien plus que ça. Tu es la personne qui illumine mes journées, celle dont le rire est ma mélodie préférée, celle qui rend le monde plus beau et plus doux rien que par sa présence. La profondeur de mon attachement est immense, et je ne peux pas l'ignorer.
+
+    Je comprends que ton cœur ne soit pas prêt, ou qu'il ne me voie pas de cette manière, et je l'accepte. Je ferai de mon mieux pour être l'ami que tu souhaites et pour continuer à être là pour toi, à te soutenir, à t'écouter, et à partager les rires.
+
+    Mais je veux aussi que tu saches ceci, avec toute la sincérité et la patience dont je suis capable: je t'attendrai.
+
+    Je ne dis pas ça pour te mettre une pression quelconque. Je dis ça pour mon propre cœur. Il m'est impossible d'éteindre ce que je ressens. Je ne sais pas ce que l'avenir nous réserve, ni ce qu'il se passera dans six mois, un an, ou plus. Mais si, un jour, les choses devaient changer pour toi, si ton cœur s'ouvrait à une autre possibilité, ma porte sera grande ouverte.
+
+    En attendant, je te promets de chérir notre amitié. Tu es une personne extraordinaire, et je suis fier de la place que j'occupe dans ta vie.
+
+    Prends soin de toi.
+    </p>
+    <p class="heart">❤❤❤</p>
+  </div>
+
+  <script>
+    function checkCode() {
+      const input = document.getElementById('codeInput').value.trim();
+      if (input === "Aser my love") {
+        document.getElementById('message').style.display = 'block';
+} else {
+        alert("Code incorrect. Essaie encore 💌");
+}
+}
+  </script>
+
+</body>
+</html>
